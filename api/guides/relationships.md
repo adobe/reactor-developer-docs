@@ -17,7 +17,7 @@ Refer to the section on [relationship requirements](#relationship-requirements-b
 
 ## Create a relationship by payload
 
-Some relationships must be manually established when you initially create a resource. To accomplish this, you must provide a `relationship` object in the request payload when you first create the parent resource. Examples of these relationships include:
+Some relationships must be manually established when you initially create a resource. To accomplish this, you must provide a `relationships` object in the request payload when you first create the parent resource. Examples of these relationships include:
 
 * [Creating a `data_element`](/api/reference/1.0/data_elements/create/) with the required `extensions`.
 * [Creating an `environment`](/api/reference/1.0/environments/create/) with the required `host` relationship.
@@ -76,13 +76,13 @@ curl -X POST \
 | Property | Description |
 | --- | --- |
 | `relationships` | An object that must be provided when creating relationships by payload. Each key in this object represents a specific relationship type. In the above example, `extension` and `rules` relationships are established, which are particular to `rule_components`. For more information on compatible relationship types for different Platform Launch resources, see the section on [relationship requirements by resource](#relationship-requirements-by-resource). |
-| `data` | Each relationship type provided under the `relationship` object must contain a `data` property, which references the `id` and `type` of the Platform Launch resource a relationship is being established with. You can create a relationship with multiple resources of the same type by formatting the `data` property as an array of objects, with each object containing the `id` and `type` of an applicable resource. |
+| `data` | Each relationship type provided under the `relationships` object must contain a `data` property, which references the `id` and `type` of the Platform Launch resource a relationship is being established with. You can create a relationship with multiple resources of the same type by formatting the `data` property as an array of objects, with each object containing the `id` and `type` of an applicable resource. |
 | `id` | The unique ID of a Platform Launch resource. Each `id` must be accompanied with a sibling `type` property, indicating the type of resource in question. |
 | `type` | The type of Platform Launch resource as referenced by a sibling `id` field. Accepted values include `data_elements`, `rules`, `extensions`, and `environments`. |
 
 ## Create a relationship by URL
 
-Unlike other Platform Launch resources, libraries establish relationships through their own dedicated `/relationship` endpoints. Examples include:
+Unlike other Platform Launch resources, libraries establish relationships through their own dedicated `/relationships` endpoints. Examples include:
 
 * [Assigning a library to an environment](/api/reference/1.0/libraries/relationships/environment/set_relationship/): `/libraries/{LIBRARY_ID}/relationships/environment`
 * [Creating a relationship between a library and a rule (or set of rules)](/api/reference/1.0/libraries/relationships/rules/add_relationships/): `/libraries/{LIBRARY_ID}/relationships/rules`

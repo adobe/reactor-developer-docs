@@ -153,7 +153,7 @@ labels:
                   <li>Boolean logic used to interpret terms in the query <code>value</code>.</li>
                   <li>Allowed values: <code>AND</code>, <code>OR</code>.</li>
                   <li>Default value: <code>AND</code>.</li>
-                  <li>May only be used in-conjuntion with <code>value</code> queries.</li>
+                  <li>May only be used in conjunction with <code>value</code> queries.</li>
                 </ul>
               </td>
             </tr>

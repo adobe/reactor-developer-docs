@@ -31,7 +31,7 @@ The scaffold tool will prompt for some initial configuration options as follows:
 
 The scaffold tool will then provide options for building the extension structure:
 
-- [Extension configuration view](../../reference/extension-configuration) - The view, HTML file, through which an extension gathers global settings from an user.{% if page.platform == 'web' %}
+- [Extension configuration view](../../reference/extension-configuration) - The view, HTML file, through which an extension gathers global settings from a user.{% if page.platform == 'web' %}
 - [Event type](../../reference/event-types) - Defines an activity for observation. For example, know when a user scrolls rapidly, or a user interacted with a page element. Events can then be utilized in rules to perform actions.{% endif %}
 - [Condition type](../../reference/condition-types) - Condition types evaluate whether something is true or false.
 For example, this can return if the user’s browser is Chrome, if they're using an iPad, or if the user is on a specific domain.

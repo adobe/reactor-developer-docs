@@ -86,7 +86,7 @@ The output would only be decryptable by systems that have the private key that
 corresponds to the `Adobe Launch Data Encryption <launch@adobe.com>` public key.
 
 This output is the value that should be supplied in a request to the Launch
-platform. The Launch platform would store this encrypted output it and
+platform. The Launch platform would store this encrypted output and
 temporarily decrypt it as necessary. For example, the Launch platform would
 decrypt Host credentials long enough to initiate a connection to the server
 and immediately remove all traces of the decrypted value.
