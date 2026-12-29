@@ -40,7 +40,7 @@ The **Add an API** screen appears. Select **Experience Platform Launch API** fro
 
 ![](/images/access-token/add-launch-api.png)
 
-On the next screen, you are prompted to create a JSON Web Token (JWT) credential be either generating a new keypair or uploading your own public key. For this tutorial, select the **Generate a key pair** option, then select **Generate keypair** in the bottom-right corner.
+On the next screen, you are prompted to create a JSON Web Token (JWT) credential by either generating a new keypair or uploading your own public key. For this tutorial, select the **Generate a key pair** option, then select **Generate keypair** in the bottom-right corner.
 
 ![](/images/access-token/create-jwt.png)
 
@@ -144,7 +144,7 @@ A successful response returns a new access token, as well as the number of secon
 
 ## Next steps
 
-By following the steps in this tutorial, you should have a valid values for `[ORG_ID]`, `[KEY]`, and `[TOKEN]`. You can now test these values by using them in a simple cURL request to the Launch API.
+By following the steps in this tutorial, you should have valid values for `[ORG_ID]`, `[KEY]`, and `[TOKEN]`. You can now test these values by using them in a simple cURL request to the Launch API.
 
 Start by attempting to make an API call to [list all companies](../../reference/1.0/companies/list). 
 

@@ -21,6 +21,6 @@ If you would like to develop extensions for Launch, [please join us](http://join
 [Adobe Tech Blog](https://medium.com/adobetech/search?q=launch)
 
 
-## Additonal Documentation
+## Additional Documentation
 
 [Launch User Docs](https://docs.adobe.com/content/help/en/launch/using/overview.html)

@@ -29,7 +29,7 @@ GET {ENDPOINT}?filter[{ATTRIBUTE_NAME}]={OPERATOR} {VALUE}
 
 **Request**
 
-The example request below retrieves a list of of published libraries by applying a filter that requires the library's `state` attribute to equal `published`.
+The example request below retrieves a list of published libraries by applying a filter that requires the library's `state` attribute to equal `published`.
 
 Before URI encoding, the syntax for this filter in the request path would look similar to the following:
 
@@ -79,5 +79,5 @@ The following table lists the supported operator values for filter parameters. K
 | `NOT` | The attribute must not equal the provided value.  |
 | `LT` | The attribute must be less than the provided value. |
 | `GT` | The attribute must be greater than the provided value. |
-| `BETWEEN` | The attribute must must fall within a specified range of values. When using this operator, [two values](#filtering-on-multiple-values) must be provided to indicate the minimum and maximum values for the desired range. |
+| `BETWEEN` | The attribute must fall within a specified range of values. When using this operator, [two values](#filtering-on-multiple-values) must be provided to indicate the minimum and maximum values for the desired range. |
 | `CONTAINS` | The attribute must contain the provided value, such as a set of characters within a string attribute. |

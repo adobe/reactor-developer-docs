@@ -28,7 +28,7 @@ An `extension.json` must consist of the following:
 
 * `iconPath`
 
-  The relative path to the icon that will be displayed for the extension within Launch. It should not not begin with a slash. It must reference an SVG file with a `.svg` extension. The SVG should be square and may be scaled by Launch.
+  The relative path to the icon that will be displayed for the extension within Launch. It should not begin with a slash. It must reference an SVG file with a `.svg` extension. The SVG should be square and may be scaled by Launch.
 
 * `author` (required)
 
@@ -62,7 +62,7 @@ An `extension.json` must consist of the following:
 
   Many of our users prefer hosting all Launch-related files on their own server. This provides users an increased level of certainty regarding file availability at runtime and they can easily scan the code for security vulnerabilities. If the library portion of your extension needs to load JavaScript files at runtime, it is recommended you use this property to list those files. The listed files will be hosted alongside the Launch runtime library. Your extension can then load the files via a URL retrieved using the [getHostedLibFileUrl](../turbine-free-variable/#turbinegethostedlibfileurlfile-string--string) method.
 
-  This option contains an array with relative paths of third-party party library files that need to be hosted.
+  This option contains an array with relative paths of third-party library files that need to be hosted.
 
 * `main` (optional)
 
@@ -143,13 +143,13 @@ An `extension.json` must consist of the following:
 
   * `libPath` (required)
 
-    The relative path to the shared module. It should not not begin with a slash. It must reference a JavaScript file with a `.js` extension.
+    The relative path to the shared module. It should not begin with a slash. It must reference a JavaScript file with a `.js` extension.
 
 {% endif %}
 
 ## Type Definition
 
-A type definition is an object used to describe an event, condition, action, or data element type. The object consists of following:
+A type definition is an object used to describe an event, condition, action, or data element type. The object consists of the following:
 
 * `name` (required)
 
@@ -165,7 +165,7 @@ A type definition is an object used to describe an event, condition, action, or 
 
 * `libPath` (required)
 
-  The relative path to the type's library module. It should not not begin with a slash. It must reference a JavaScript file with a `.js` extension.
+  The relative path to the type's library module. It should not begin with a slash. It must reference a JavaScript file with a `.js` extension.
 
 * `viewPath` (optional)
 
@@ -224,7 +224,7 @@ If we set a `propertyPath` of `foo.baz[]` we would transform each value in the `
 
 If we set a `propertyPath` of `foo.baz` we would transform the `baz` array.
 
-Property Path's can use any combination of array and object notation to apply transforms at any level of the settings object.
+Property paths can use any combination of array and object notation to apply transforms at any level of the settings object.
 
 {% alert warning, Sandbox Support %}
 Using array notation in the `propertyPath` attribute (e.g. `foo.baz[]`) is *not yet supported in the extension sandbox* tool.
@@ -310,7 +310,7 @@ When the user saves the rule, the settings object saved by the view may look lik
 }
 ```
 
-We would like the user's code to be placed into a separate file instead of included inside in the Launch runtime library. When a rule using our action fires within the Launch runtime library, we would like to load the user's code by appending a script element to the document body. To solve our example problem, we would define the transform on the action type definition in `extension.json` as follows:
+We would like the user's code to be placed into a separate file instead of included inside the Launch runtime library. When a rule using our action fires within the Launch runtime library, we would like to load the user's code by appending a script element to the document body. To solve our example problem, we would define the transform on the action type definition in `extension.json` as follows:
 
 ```json
 {
@@ -361,7 +361,7 @@ When the user saves the rule, the settings object saved by the view may look lik
 }
 ```
 
-We would like to not include the property `bar` inside in the Launch runtime library. To solve our example problem, we would define the transform on the action type definition in `extension.json` as follows:
+We would like to not include the property `bar` inside the Launch runtime library. To solve our example problem, we would define the transform on the action type definition in `extension.json` as follows:
 
 ```json
 {

@@ -27,7 +27,7 @@ See the guide on [creating a rule component in the API](/api/reference/1.0/rule_
 
 A [data element](/api/reference/1.0/data_elements/index/) must be associated with an extension package when it is first created, as each extension package defines the compatible types for its delegate data elements, as well as their intended behavior.
 
-For example, to create a data element that uses the `cookie` type as defined by a the extension package `example-package`, the data element would use the following `delegate_descriptor_id` value: `example-package::dataElements::cookie`.
+For example, to create a data element that uses the `cookie` type as defined by the extension package `example-package`, the data element would use the following `delegate_descriptor_id` value: `example-package::dataElements::cookie`.
 
 See the guide on [creating a data element in the API](/api/reference/1.0/data_elements/create/) for more information.
 
@@ -37,7 +37,7 @@ An [extension](/api/reference/1.0/extensions/index/) is automatically associated
 
 >[!NOTE]
 >
->Extensions that do not require custom settings to not need a delegate descriptor ID.
+>Extensions that do not require custom settings do not need a delegate descriptor ID.
 
 For example, to add a delegate descriptor ID to an extension that belongs to the extension package `example-package`, the extension would use the following `delegate_descriptor_id` value: `example-package::extensionConfiguration::config`.
 

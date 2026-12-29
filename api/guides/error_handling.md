@@ -11,7 +11,7 @@ following ways:
 
 When performing an API request that results in an immediate error, an error
 response will be returned by the API, with the HTTP code reflecting the general
-type of error that occured.
+type of error that occurred.
 
 #### Resource `meta`
 
